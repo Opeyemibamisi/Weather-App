@@ -1,0 +1,56 @@
+.display-card {
+  background: rgba(0, 0, 0, 0.493);
+  place-self: center;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: min(500px, 80vw);
+  height: min(600px, 80vh);
+}
+.searchbar {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  width: 70%;
+}
+button {
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #5d5dac;
+  color: white;
+  box-shadow: 2px 2px 5px rgb(112, 112, 112);
+}
+button:hover {
+  background-color: #4b4b9c;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+
+.weather-details {
+  margin-top: 20px;
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+img {
+  width: 150px;
+}
+
+.weather-details h2,
+.weather-details h3,
+.weather-details p {
+  font-size: clamp(1rem, 2vw, 1.5rem);
+}
